@@ -1,5 +1,5 @@
 # Hand written digits classification:
-This Repo serves as a demo of the workflow, principals and bestt practice of MLOps.  
+This Repo serves as a demo of the workflow, principals and best practice of MLOps.  
 You can find the tutorials on my Medium Profile: <a target="_blank" href="https://medium.com/@Chim-SO">Chayma Zatout (@Chim-SO)</a>.
 
 
